@@ -90,7 +90,7 @@ BS19_1: J SPORTS 1
 BS19_2: J SPORTS 2  
 BS19_3: J SPORTS 3  
 BS21_0: WOWOWプラス  
-BS21_1: 日本映画専門チャンネル  
+BS21_1: 時代劇専門チャンネル  
 BS21_2: グリーンチャンネル  
 BS23_0: ディズニーチャンネル  
 BS23_1: BSよしもと  
@@ -102,8 +102,8 @@ CS2-CS24: CS Channels
 
 ----
 ##  動作確認環境
-Ubuntu 24.04.3 LTS GNU/Linux  
-Linux 6.8.0-88-generic SMP x86_64
+Ubuntu 26.04.1 LTS GNU/Linux  
+Linux 7.0.0-44-generic SMP x86_64
 
 ## Special Thanks
 2chの「Linuxでテレビ総合」スレッドの皆様

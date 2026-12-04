@@ -58,7 +58,7 @@ ISDB_T_FREQ_CONV_TABLE    isdb_t_conv_table[] = {
     {   9, CHTYPE_SATELLITE, 3, "244"},  /* 244ch：J SPORTS 3 */
     /* ch.21 */
     {  10, CHTYPE_SATELLITE, 0, "252"},  /* 252ch：WOWOWプラス */
-    {  10, CHTYPE_SATELLITE, 1, "255"},  /* 255ch：日本映画専門チャンネル */
+    {  10, CHTYPE_SATELLITE, 1, "255"},  /* 255ch：時代劇専門チャンネル */
     {  10, CHTYPE_SATELLITE, 2, "234"},  /* 234ch：グリーンチャンネル */
     /* ch.23 */
     {  11, CHTYPE_SATELLITE, 0, "256"},  /* 256ch：ディズニーチャンネル */
@@ -72,7 +72,7 @@ ISDB_T_FREQ_CONV_TABLE    isdb_t_conv_table[] = {
                                           * 339ch：ディズニージュニア */
     {  13, CHTYPE_SATELLITE, 0, "CS4"},  /* ND4：
                                           * 250ch：スカイA
-                                          * 292ch：時代劇専門チャンネル
+                                          * 292ch：日本映画専門チャンネル
                                           * 301ch：エンタメ〜テレ
                                           * 323ch：MTV */
     {  14, CHTYPE_SATELLITE, 0, "CS6"},  /* ND6：

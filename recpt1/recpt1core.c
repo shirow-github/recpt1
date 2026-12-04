@@ -223,7 +223,7 @@ show_channels(void)
 	fprintf(stderr, "BS19_2: J SPORTS 2\n");
 	fprintf(stderr, "BS19_3: J SPORTS 3\n");
 	fprintf(stderr, "BS21_0: WOWOWプラス\n");
-	fprintf(stderr, "BS21_1: 日本映画専門チャンネル\n");
+	fprintf(stderr, "BS21_1: 時代劇専門チャンネル\n");
 	fprintf(stderr, "BS21_2: グリーンチャンネル\n");
 	fprintf(stderr, "BS23_0: ディズニーチャンネル\n");
 	fprintf(stderr, "BS23_1: BSよしもと\n");
